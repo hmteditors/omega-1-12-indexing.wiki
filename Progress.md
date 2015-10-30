@@ -1,0 +1,1 @@
+10/30 Stopped halfway through 8v, tons of marks Byzantine side
