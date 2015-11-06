@@ -1,5 +1,5 @@
-# Notes and observations to revisit
+Team members should use the wiki to keep notes on any observations we need to study later, and a kind of regular work journal recording progress and/or plans.
 
-On folio 9 recto:  blank line labelled οὐδὲν ἀπολείπει 
+In the fall of 2015, we want to investigate the horizontal marks that appear over some personal names, and have no parallel in other MSS of the HMT project.
 
-On folio 8 verso: High density of marks on lower Byzantine side
+See notes on [this research project](Bars.html)
