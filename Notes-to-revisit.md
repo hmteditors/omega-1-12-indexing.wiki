@@ -4,4 +4,4 @@ Observations we should investigate at some point:
 - On folio 9 recto: blank line labelled οὐδὲν ἀπολείπει
 - On folio 9 recto: possible bar mark or abbreviation on byzantine side line 1.159
 - On folio 10 recto: missing line (1.265)
-- On folio 15 recto: Bar mark over name of Porphyry?
+- On folio 15 recto: Bar mark in scholia over name of Porphyry?
