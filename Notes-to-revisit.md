@@ -11,4 +11,4 @@ Observations we should investigate at some point:
 - On folio 36 recto: added "d'" in text (4.238)
 - On folio 37 recto: unknown multiform (4.318)
 - On folio 37 recto: unknown multiform (4.321)
-- On folio 37 recto: text does not match up
+- On folio 37 recto: text does not match up; lines 4.334-4.336 missing
