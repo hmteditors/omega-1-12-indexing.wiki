@@ -8,3 +8,4 @@ Observations we should investigate at some point:
 - On folio 11 verso: missing line (1.358)
 - On folio 12 recto: purple 'X' between Homeric and Byzantine columns
 - On folio 15 recto: Bar mark in scholia over name of Porphyry?
+- On folio 36 recto: added "d'" in text (4.238)
