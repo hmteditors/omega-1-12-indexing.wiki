@@ -12,3 +12,4 @@ Observations we should investigate at some point:
 - On folio 37 recto: unknown multiform (4.318)
 - On folio 37 recto: unknown multiform (4.321)
 - On folio 37 recto: missing lines 4.334-4.336
+- On folio 37 recto: Standard Iliad "ephoplizwmen" Omega 1-12 "ephoplizoimen"
