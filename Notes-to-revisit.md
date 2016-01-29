@@ -10,4 +10,5 @@ Observations we should investigate at some point:
 - On folio 15 recto: Bar mark in scholia over name of Porphyry?
 - On folio 36 recto: added "d'" in text (4.238)
 - On folio 37 recto: unknown multiform (4.318)
+- On folio 37 recto: unknown multiform (4.321)
 - On folio 37 recto: text does not match up
