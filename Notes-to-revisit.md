@@ -17,3 +17,4 @@ Observations we should investigate at some point:
 - On folio 37 recto: unknown multiform (4.353)
 - On folio 41 recto: "moi" substituted for "meu" (5.115)
 - ILIAD PAGE INDEX all rectos 42-99 displaced to the end of the document
+- On folio 48 recto: "beblhkei" instead of "beblhkein" (5.661)
