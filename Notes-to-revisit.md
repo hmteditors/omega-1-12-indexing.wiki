@@ -19,3 +19,4 @@ Observations we should investigate at some point:
 - ILIAD PAGE INDEX all rectos 42-99 displaced to the end of the document
 - On folio 48 recto: "beblhkei" instead of "beblhkein" (5.661)
 - On folio 50 verso: "ginwskw" instead of "gignwskw"
+- ON FOLIO 50 VERSO: added line in different hand and ink
