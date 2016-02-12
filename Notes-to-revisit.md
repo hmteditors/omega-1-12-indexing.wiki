@@ -16,7 +16,7 @@ Observations we should investigate at some point:
 - On folio 37 recto: Standard Iliad line 4.351 "methiemen" missing iota in Omega 1-12. Possibly erased?
 - On folio 37 recto: unknown multiform (4.353)
 - On folio 41 recto: "moi" substituted for "meu" (5.115)
-- ILIAD PAGE INDEX all rectos 42-99 displaced to the end of the document
+- ILIAD PAGE INDEX all rectos 42-99 displaced to the end of the page
 - On folio 48 recto: "beblhkei" instead of "beblhkein" (5.661)
 - On folio 50 verso: "ginwskw" instead of "gignwskw"
 - ON FOLIO 50 VERSO: added line in different hand and ink
