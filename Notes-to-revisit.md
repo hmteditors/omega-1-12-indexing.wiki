@@ -12,7 +12,7 @@ Observations we should investigate at some point:
 - On folio 37 recto: unknown multiform (4.318)
 - On folio 37 recto: unknown multiform (4.321)
 - On folio 37 recto: missing lines 4.334-4.336, moved to between Standard Iliad lines 4.357 and 4.358
-- On folio 37 recto: Standard Iliad "ephoplizwmen" Omega 1-12 "ephoplizoimen"
+- On folio 37 recto: Standard Iliad subjunctive "ephoplizwmen" Omega 1-12 optative "ephoplizoimen"
 - On folio 37 recto: Standard Iliad line 4.351 "methiemen" missing iota in Omega 1-12. Possibly erased?
 - On folio 37 recto: unknown multiform (4.353)
 - On folio 41 recto: "moi" substituted for "meu" (5.115)
