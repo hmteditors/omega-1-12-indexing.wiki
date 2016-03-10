@@ -19,4 +19,4 @@ Observations we should investigate at some point:
 - ILIAD PAGE INDEX all rectos 42-99 displaced to the end of the page
 - On folio 48 recto: "beblhkei" instead of "beblhkein" (5.661)
 - On folio 50 verso: "ginwskw" instead of "gignwskw"
-- ON FOLIO 50 VERSO: added line in different hand and ink between standard Iliad lines 5.841 and 5.842
+- ON FOLIO 50 VERSO: standard Iliad line 5.846 inserted in different hand and ink between standard Iliad lines 5.841 and 5.842. Standard Iliad line 5.846 is also in its standard placement, and is thus doubled a few lines apart.
