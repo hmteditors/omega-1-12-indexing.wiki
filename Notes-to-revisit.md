@@ -4,11 +4,11 @@ Observations we should investigate at some point:
 - On folio 8 verso: High density of marks on lower Byzantine side
 - On folio 9 recto: blank line labelled οὐδὲν ἀπολείπει
 - On folio 9 recto: possible bar mark or abbreviation on byzantine side line 1.159
-- On folio 10 recto: missing line (1.265)
-- On folio 11 verso: missing line (1.358)
+- On folio 10 recto: missing line (1.265) (Athenian propaganda mentioning Theseus)
+- On folio 11 verso: missing line (1.358) (Line and Byzantine gloss added in left margin)
 - On folio 12 recto: purple 'X' between Homeric and Byzantine columns to indicate that the two corresponding lines in the Byzantine gloss were written in the wrong order
-- On folio 15 recto: Bar mark in scholia over name of Porphyry?
-- On folio 17 verso: standard Iliad line 2.206 missing
+- On folio 15 recto: Bar mark in scholia over name of Porphyry
+- On folio 17 verso: standard Iliad line 2.206 missing (According to Kirk many mss omit this verse as it seems a later addition and is metrically impossible)
 - On folio 36 recto: added "d'" in text (4.238)
 - On folio 37 recto: unknown multiform (4.318)
 - On folio 37 recto: unknown multiform (4.321)
