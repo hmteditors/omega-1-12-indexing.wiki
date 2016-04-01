@@ -9,6 +9,7 @@ Observations we should investigate at some point:
 - On folio 12 recto: purple 'X' between Homeric and Byzantine columns to indicate that the two corresponding lines in the Byzantine gloss were written in the wrong order
 - On folio 15 recto: Bar mark in scholia over name of Porphyry
 - On folio 17 verso: standard Iliad line 2.206 missing (According to Kirk many mss omit this verse as it seems a later addition and is metrically impossible)
+- On folio 22 recto: ......................... Um what....?
 - On folio 36 recto: added "d'" in text (4.238)
 - On folio 37 recto: unknown multiform (4.318)
 - On folio 37 recto: unknown multiform (4.321)
