@@ -23,4 +23,4 @@ Observations we should investigate at some point:
 - On folio 50 verso: "ginwskw" instead of "gignwskw"
 - ON FOLIO 50 VERSO: standard Iliad line 5.846 inserted in different hand and ink between standard Iliad lines 5.841 and 5.842. Standard Iliad line 5.846 is also in its standard placement, and is thus doubled a few lines apart. I believe the mistake was made because standard Iliad lines 5.842 and 5.847 are almost identical.
 - On folio 58 recto: Standard Iliad line 6.500 minusverse
-- On folio 65 verso: No Iliad text, instead a lengthy
+- On folio 65 verso: No Iliad text, instead a lengthy set of commentary
