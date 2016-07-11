@@ -25,3 +25,4 @@ Observations we should investigate at some point:
 - On folio 58 recto: Standard Iliad line 6.500 minusverse
 - On folio 65 verso: No Iliad text, instead a lengthy set of commentary
 - On folio 68 verso: plus verse, last line of page.
+- On folio 70 recto: minus verse, 8.277
